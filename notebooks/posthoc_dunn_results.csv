@@ -1,0 +1,4 @@
+Baseline,Comparison,Accuracy_pval,Kappa_pval
+sampled,synthetic,0.020921335337794014,0.043308142810791955
+sampled,upsampled,0.14891467317876572,0.020921335337794014
+sampled,mixed,1.0,0.020921335337794014
